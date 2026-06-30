@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1782818246 source:c:\users\user\onedrive\desktop\sanke game\snake.cpp
+	<iostream>
+	<cstdlib>
+	<vector>
+	<conio.h>
+	<windows.h>
+	<ctime>
+
